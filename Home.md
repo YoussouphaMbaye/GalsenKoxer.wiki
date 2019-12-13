@@ -2,7 +2,7 @@
 
 App name: Galsen Kox
 
-Team: Groupe 1
+Team:
 .Youssoupha Mbaye CISSE
 .Papa Assane GUEYE
 .Amy SOW
